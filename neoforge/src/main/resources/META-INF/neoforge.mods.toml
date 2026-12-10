@@ -4,9 +4,9 @@ issueTrackerURL = "https://github.com/Darkhax-Minecraft/PrickleMC/issues"
 
 [[mods]]
 modId = "prickle"
-version = "26.3.0.0"
+version = "26.4.0.0"
 displayName = "PrickleMC"
-updateJSONURL = "https://updates.blamejared.com/get?n=prickle&gv=26.3&ml=neoforge"
+updateJSONURL = "https://updates.blamejared.com/get?n=prickle&gv=26.4&ml=neoforge"
 displayURL = "https://www.curseforge.com/minecraft/mc-mods/prickle"
 iconFile = "logo_prickle.png"
 credits = "This project is made possible with Patreon support from players like you. Thank you! lothrazar, techsquirrel, Tobias Ward, noobanidus"
@@ -22,14 +22,14 @@ config = "prickle.neoforge.mixins.json"
 [[dependencies.prickle]]
 modId = "minecraft"
 type = "required"
-versionRange = "26.3"
+versionRange = "26.4"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.prickle]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3.0.16-beta,)"
+versionRange = "[26.4.0.4-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
